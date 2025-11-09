@@ -1,0 +1,13 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore environment & secrets
+.env
+
+# Ignore uploads and cache
+uploads/
+debug.log
+
+# Ignore IDE settings
+.vscode/
